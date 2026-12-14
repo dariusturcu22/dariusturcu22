@@ -1,48 +1,48 @@
-# Hi, I'm Darius-Mihai Turcu 👋
-**CS Student @ UBB FMI Cluj-Napoca**
+# Darius-Mihai Turcu
 
-I'm a 2nd-year CS student at UBB with a focus on full-stack development. I've built several full-stack applications and definitely have a preference for backend systems. Currently, I'm really enjoying the Spring Boot + Next.js stack on my latest project, but I also like using FastAPI or Python for quick prototyping and diving into low-level C++/Java labs for university.
+I'm a third-year Computer Science student at Babeș-Bolyai University in Cluj-Napoca, graduating in July 2027. Last summer I was an AI intern at Computacenter. I like AI/ML and backend work.
 
-- 🛠 **Current Project**: **My Hitster** – AI-assisted music trivia generator (Spring Boot + Next.js + Flutter).
-- 🏆 **Hackathons**: Team Lead @ Smarthack (Siemens) & Hermes (Cloudflight).
-- 🌍 **Languages**: Romanian (Native), English (C2), German (B2).
+## How I work
 
----
+I experiment a lot with AI coding agents. I use them to start side projects quickly and see how far they get, and I check the results myself before I trust them.
 
-### 💻 Technical Stack
+## Right now
 
-**Web & Full-Stack**
+- Bachelor thesis about finding new buildings in Cluj from satellite images. Still a prototype.
+- Rootine, a university team project that I lead.
+- hittiguess, my multiplayer music game. I keep working on it when I have time.
 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
+## Projects
 
-**Backend & Systems**
+### Main
 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=for-the-badge&logo=Qt&logoColor=white)
+- [hittiguess](https://github.com/dariusturcu22/hittiguess): a music guessing game you play with friends in the browser. Live at [hittiguess.com](https://hittiguess.com).
+- [Rootine](https://github.com/dariusturcu22/rootine): farmers photograph a leaf and get the likely plant disease, plus weather warnings. A university project with a team of 8.
 
-**Databases & Infrastructure**
+### Side projects, hackathons and coursework
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Bash](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
+- [AI Interviewer](https://github.com/dariusturcu22/ai-interviewer): practice job interviews with an AI that adapts its questions to your answers.
+- [charcraft](https://github.com/dariusturcu22/charcraft): turns character artwork into a 3D-printable cookie cutter and a cross-stitch pattern.
+- [Kiri](https://github.com/dariusturcu22/Kiri): a property-management app, unfinished.
+- [Pseudocronic](https://github.com/dariusturcu22/pseudocronic): a Smarthack 2025 hackathon project, a compiler from Romanian pseudocode to C++, made with a team of four.
+- [toy-language-interpreter](https://github.com/dariusturcu22/toy-language-interpreter): an interpreter for a small language, with a debugger. A university project.
+- [ai-university-labs](https://github.com/dariusturcu22/ai-university-labs): my university AI and ML labs.
 
----
+## Stack
 
-### 📫 Contact
-- **Email**: dariusturcu22@gmail.com
-- **LinkedIn**: [linkedin.com/in/dariusturcu22](https://linkedin.com/in/dariusturcu22)
+<img src="https://skillicons.dev/icons?i=py,java,ts,js,cs,cpp,c,pytorch,sklearn,spring,dotnet,fastapi,nextjs,react,tailwind,postgres,mongodb,docker,githubactions,azure,git,linux&perline=11" alt="Python, Java, TypeScript, JavaScript, C#, C++, C, PyTorch, scikit-learn, Spring Boot, ASP.NET Core, FastAPI, Next.js, React, Tailwind CSS, PostgreSQL, MongoDB, Docker, GitHub Actions, Azure, Git, Linux">
+
+## Activity
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/stats-dark.svg">
+    <img src="profile/stats-light.svg" alt="GitHub stats" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/top-langs-dark.svg">
+    <img src="profile/top-langs-light.svg" alt="Most used languages" width="49%">
+  </picture>
+</p>
+
+Reach me at [dariusturcu22@gmail.com](mailto:dariusturcu22@gmail.com) or [linkedin.com/in/dariusturcu22](https://linkedin.com/in/dariusturcu22).
