@@ -17,7 +17,7 @@ I experiment a lot with AI coding agents. I use them to start side projects quic
 ### Main
 
 - [hittiguess](https://github.com/dariusturcu22/hittiguess): a music guessing game you play with friends in the browser. Live at [hittiguess.com](https://hittiguess.com).
-- [Rootine](https://github.com/dariusturcu22/rootine): farmers photograph a leaf and get the likely plant disease, plus weather warnings. A university project with a team of 8.
+- [Rootine](https://github.com/dariusturcu22/rootine): farmers photograph a leaf and get the likely plant disease, plus weather warnings. Team lead for a team of 8.
 
 ### Side projects, hackathons and coursework
 
